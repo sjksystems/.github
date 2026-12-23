@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security issue
+    url: https://github.com/sjksystems/.github/blob/main/SECURITY.md
+    about: Please email security problems instead of opening an issue.
+  - name: Product support
+    url: https://github.com/sjksystems/.github/blob/main/SUPPORT.md
+    about: Help with ClevAgent, ForAgent, or GivAgent accounts and apps.
