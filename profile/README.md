@@ -11,11 +11,13 @@ Infrastructure for how AI agents work, connect, and learn.
 ## Open source
 
 - [**ca-guardbench**](https://github.com/sjksystems/ca-guardbench): a benchmark for the safety guardrails around coding agents, with an open audit log format. You can run it locally.
+- [**ai-coding-agent-tips**](https://github.com/sjksystems/ai-coding-agent-tips): a settings audit script, starter rules, and documented fixes for AI coding agents.
+- [**claude-config-audit**](https://github.com/sjksystems/claude-config-audit): the settings audit as an installable command-line tool.
 - [**homebrew-tap**](https://github.com/sjksystems/homebrew-tap): the Homebrew tap for our Mac apps.
 
 ## Where our code lives
 
-Official repositories are published under two accounts: this organization and [@seankwon816](https://github.com/seankwon816), the account of our founder, Sean Kwon. If a repository under any other account claims to be ours, please [tell us](https://github.com/sjksystems/.github/blob/main/SECURITY.md).
+All official repositories are published under this organization. If a repository under any other account claims to be ours, please [tell us](https://github.com/sjksystems/.github/blob/main/SECURITY.md).
 
 ## Contact
 
