@@ -21,4 +21,4 @@ All official repositories are published under this organization. If a repository
 
 ## Contact
 
-[Support](https://github.com/sjksystems/.github/blob/main/SUPPORT.md) · [Report a security issue](https://github.com/sjksystems/.github/blob/main/SECURITY.md) · [Discord](https://discord.gg/v5KFPkn4ux) · [sjksystems.com](https://sjksystems.com)
+[Support](https://github.com/sjksystems/.github/blob/main/SUPPORT.md) · [Report a security issue](https://github.com/sjksystems/.github/blob/main/SECURITY.md) · [sjksystems.com](https://sjksystems.com)
